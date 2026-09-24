@@ -259,14 +259,14 @@ limitations under the License.
 ### URIs
 
 - `content://mms`
-- `content://mms/report-request`
-- `content://mms/report-status`
 - `content://mms/inbox`
 - `content://mms/sent`
 - `content://mms/drafts`
 - `content://mms/outbox`
 - `content://mms/part`
 - `content://mms/rate`
+- `content://mms/report-request`
+- `content://mms/report-status`
 
 ## Examples
 

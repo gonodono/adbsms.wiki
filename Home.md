@@ -1,13 +1,15 @@
-The wiki is mostly information pulled from the source and documentation,
-reformatted and reorganized for CLI users. For instance, class structures and
-variable declarations have been stripped, since they're not used at all in
-`adb`; only the values matter.
+Please use the sidebar to the right to navigate.
 
-Additionally, items are in generally the same arrangement as in the source code,
-as developers tend to group and order things by relevance and importance. The
-official published documentation, on the other hand, is all alphabetized, so you
-end up with, for example, SMS's `type` column buried at the bottom even though
-it's clearly a fundamental property.
+This wiki is mostly information pulled from the source code and documentation,
+reorganized and reformatted for CLI users. To wit, nonessentials like class
+structures and variable declarations have been stripped, since they're not used
+at all in `adb`; only the values matter.
+
+Additionally, items are generally in the same arrangement as in the source code,
+as developers tend to group and order things by relevance and importance, which
+is more helpful for casual users. The official published documentation, on the
+other hand, is all alphabetized, so you end up with, for example, SMS's `type`
+column buried at the bottom even though it's clearly a fundamental property.
 
 Please note that these pages are merely loose guides, not definitive listings,
 and they may disagree markedly with some real world environments. I'm not sure
