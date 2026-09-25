@@ -59,7 +59,7 @@ number, allowing for partial matches and lenient formatting.
 adb shell content query --uri content://adbmms-sms.min/messages/byphone/1234567
 ```
 
-## Documentation
+## Documentation links
 
 - [`android.provider.Telephony.MmsSms`][MmsSms]
 - [`android.provider.Telephony.MmsSms.PendingMessages`][PendingMessages]

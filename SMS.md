@@ -205,7 +205,7 @@ adb shell content query --uri content://adbsms.min/conversations/137 --projectio
 
 <br />
 
-## Documentation
+## Documentation links
 
 - [`android.provider.BaseColumns`][BaseColumns]
 - [`android.provider.Telephony.TextBasedSmsColumns`][TextBasedSmsColumns]

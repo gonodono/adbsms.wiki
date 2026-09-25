@@ -277,7 +277,7 @@ for each its ID and box type.
 adb shell content query --uri content://adbmms --projection _id:msg_box
 ```
 
-## Documentation
+## Documentation links
 
 - [`android.provider.BaseColumns`][BaseColumns]
 - [`android.provider.Telephony.BaseMmsColumns`][BaseMmsColumns]
